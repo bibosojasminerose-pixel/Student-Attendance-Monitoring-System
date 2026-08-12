@@ -1,0 +1,1119 @@
+/* =========================================================
+   BSIT 3A HAMILTON
+   STUDENT ATTENDANCE MONITORING SYSTEM
+   LOGIN PAGE CSS
+========================================================= */
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   BODY
+========================================================= */
+
+body {
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #d8c2f4,
+            #f1e8fa,
+            #c9aceb
+        );
+
+    color: #2b2035;
+
+}
+
+
+/* =========================================================
+   LOGIN PAGE
+========================================================= */
+
+.login-page {
+
+    width: 94%;
+
+    max-width: 1300px;
+
+    min-height: 90vh;
+
+    margin: 5vh auto;
+
+    display: flex;
+
+    overflow: hidden;
+
+    border-radius: 30px;
+
+    background: white;
+
+    box-shadow:
+        0 25px 60px
+        rgba(54, 25, 80, 0.25);
+
+}
+
+
+/* =========================================================
+   LEFT SIDE
+========================================================= */
+
+.login-left {
+
+    width: 50%;
+
+    min-height: 90vh;
+
+    padding: 45px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #7030a8,
+            #963fda,
+            #c16be8
+        );
+
+}
+
+
+/* Decorative circle */
+
+.login-left::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 400px;
+
+    height: 400px;
+
+    border-radius: 50%;
+
+    right: -200px;
+
+    top: -170px;
+
+    background:
+        rgba(255,255,255,0.08);
+
+}
+
+
+/* Decorative circle */
+
+.login-left::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+
+    height: 300px;
+
+    border-radius: 50%;
+
+    left: -170px;
+
+    bottom: -150px;
+
+    background:
+        rgba(255,255,255,0.06);
+
+}
+
+
+/* =========================================================
+   LEFT CONTENT
+========================================================= */
+
+.left-content {
+
+    position: relative;
+
+    z-index: 2;
+
+    max-width: 500px;
+
+    height: 100%;
+
+    margin: auto;
+
+}
+
+
+/* =========================================================
+   SYSTEM LOGO
+========================================================= */
+
+.system-logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 70px;
+
+}
+
+
+.logo-icon {
+
+    width: 48px;
+
+    height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 15px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #d25cff,
+            #7625d1
+        );
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 8px 20px
+        rgba(50, 10, 80, 0.25);
+
+}
+
+
+.system-logo strong {
+
+    display: block;
+
+    font-size: 16px;
+
+}
+
+
+.system-logo span {
+
+    display: block;
+
+    margin-top: 3px;
+
+    color: #e2d2ed;
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =========================================================
+   BADGE
+========================================================= */
+
+.badge {
+
+    display: inline-block;
+
+    margin-bottom: 20px;
+
+    padding: 8px 14px;
+
+    border-radius: 30px;
+
+    background:
+        rgba(255,255,255,0.17);
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =========================================================
+   WELCOME TEXT
+========================================================= */
+
+.welcome-text h1 {
+
+    margin-bottom: 18px;
+
+    font-size: 42px;
+
+    line-height: 1.12;
+
+}
+
+
+.welcome-text h1 strong {
+
+    color: white;
+
+}
+
+
+.welcome-text p {
+
+    max-width: 440px;
+
+    margin-bottom: 35px;
+
+    color: #f1e5f8;
+
+    font-size: 14px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================================================
+   ATTENDANCE PREVIEW
+========================================================= */
+
+.attendance-preview {
+
+    width: 330px;
+
+    padding: 23px;
+
+    border-radius: 23px;
+
+    background:
+        rgba(39, 12, 58, 0.75);
+
+    box-shadow:
+        0 20px 40px
+        rgba(50, 10, 70, 0.25);
+
+    backdrop-filter: blur(10px);
+
+}
+
+
+/* =========================================================
+   PREVIEW TOP
+========================================================= */
+
+.preview-top {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+}
+
+
+.preview-top small {
+
+    color: #c9b4d3;
+
+    font-size: 8px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.preview-top h3 {
+
+    margin-top: 5px;
+
+    font-size: 17px;
+
+}
+
+
+.check-icon {
+
+    width: 35px;
+
+    height: 35px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #9844d7;
+
+}
+
+
+/* =========================================================
+   PREVIEW NUMBER
+========================================================= */
+
+.preview-number {
+
+    display: flex;
+
+    align-items: end;
+
+    gap: 10px;
+
+    margin-top: 25px;
+
+}
+
+
+.preview-number strong {
+
+    font-size: 42px;
+
+}
+
+
+.preview-number span {
+
+    padding-bottom: 8px;
+
+    color: #c7b6d1;
+
+    font-size: 10px;
+
+}
+
+
+/* =========================================================
+   PREVIEW PROGRESS
+========================================================= */
+
+.preview-progress {
+
+    width: 100%;
+
+    height: 7px;
+
+    margin:
+        15px 0 22px;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    background: #53325f;
+
+}
+
+
+.preview-progress div {
+
+    width: 87%;
+
+    height: 100%;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #d68aff,
+            #9c42dd
+        );
+
+}
+
+
+/* =========================================================
+   PREVIEW STATS
+========================================================= */
+
+.preview-stats {
+
+    display: flex;
+
+    justify-content: space-between;
+
+}
+
+
+.preview-stats div {
+
+    text-align: center;
+
+}
+
+
+.preview-stats strong {
+
+    display: block;
+
+    font-size: 17px;
+
+}
+
+
+.preview-stats span {
+
+    display: block;
+
+    margin-top: 4px;
+
+    color: #a995b1;
+
+    font-size: 9px;
+
+}
+
+
+/* =========================================================
+   RIGHT SIDE
+========================================================= */
+
+.login-right {
+
+    width: 50%;
+
+    min-height: 90vh;
+
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 45px;
+
+    background: #fbfaff;
+
+}
+
+
+/* =========================================================
+   BACK HOME
+========================================================= */
+
+.back-home {
+
+    position: absolute;
+
+    top: 30px;
+
+    left: 35px;
+
+    color: #7c48a0;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    transition: 0.2s;
+
+}
+
+
+.back-home:hover {
+
+    color: #8c36ce;
+
+}
+
+
+/* =========================================================
+   LOGIN CARD
+========================================================= */
+
+.login-card {
+
+    width: 100%;
+
+    max-width: 430px;
+
+    padding: 38px;
+
+    border:
+        1px solid #eee7f3;
+
+    border-radius: 25px;
+
+    background: white;
+
+    box-shadow:
+        0 15px 40px
+        rgba(64, 30, 85, 0.08);
+
+}
+
+
+/* =========================================================
+   LOGIN ICON
+========================================================= */
+
+.login-icon {
+
+    width: 55px;
+
+    height: 55px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 18px;
+
+    border-radius: 17px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #a848e6,
+            #7628b5
+        );
+
+    font-size: 23px;
+
+    box-shadow:
+        0 8px 20px
+        rgba(128, 42, 180, 0.2);
+
+}
+
+
+/* =========================================================
+   LOGIN TITLE
+========================================================= */
+
+.login-card h2 {
+
+    color: #302139;
+
+    font-size: 27px;
+
+}
+
+
+.login-subtitle {
+
+    margin-top: 7px;
+
+    margin-bottom: 28px;
+
+    color: #948a9b;
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================================
+   ERROR
+========================================================= */
+
+.error {
+
+    margin-bottom: 20px;
+
+    padding: 12px 14px;
+
+    border:
+        1px solid #f1c7d0;
+
+    border-radius: 10px;
+
+    color: #a22b47;
+
+    background: #fff0f3;
+
+    font-size: 12px;
+
+}
+
+
+/* =========================================================
+   FORM GROUP
+========================================================= */
+
+.form-group {
+
+    margin-bottom: 18px;
+
+}
+
+
+.form-group label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #44344e;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+}
+
+
+/* =========================================================
+   SELECT + INPUT
+========================================================= */
+
+.form-group select,
+.form-group input {
+
+    width: 100%;
+
+    height: 48px;
+
+    padding:
+        0 14px;
+
+    border:
+        1px solid #e4dce9;
+
+    border-radius: 12px;
+
+    outline: none;
+
+    color: #3b3042;
+
+    background: #faf8fc;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    transition: 0.2s;
+
+}
+
+
+.form-group select:focus,
+.form-group input:focus {
+
+    border-color: #9b45d5;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 3px
+        rgba(155, 69, 213, 0.10);
+
+}
+
+
+/* =========================================================
+   PASSWORD NOTE
+========================================================= */
+
+.password-note {
+
+    margin-top: -5px;
+
+    margin-bottom: 20px;
+
+    color: #9b929f;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+
+}
+
+
+/* =========================================================
+   LOGIN BUTTON
+========================================================= */
+
+.login-button {
+
+    width: 100%;
+
+    height: 50px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    border: none;
+
+    border-radius: 13px;
+
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            #8c38d1,
+            #a64ce2
+        );
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 10px 25px
+        rgba(130, 48, 177, 0.25);
+
+    transition: 0.25s;
+
+}
+
+
+.login-button:hover {
+
+    transform:
+        translateY(-2px);
+
+    box-shadow:
+        0 14px 28px
+        rgba(130, 48, 177, 0.32);
+
+}
+
+
+.login-button span {
+
+    font-size: 18px;
+
+}
+
+
+/* =========================================================
+   ROLE INFORMATION
+========================================================= */
+
+.role-info {
+
+    margin-top: 28px;
+
+    padding-top: 22px;
+
+    border-top:
+        1px solid #eee8f2;
+
+}
+
+
+.role-title {
+
+    margin-bottom: 14px;
+
+    color: #756a7b;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* =========================================================
+   ROLES
+========================================================= */
+
+.roles {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 8px;
+
+}
+
+
+.role-item {
+
+    padding: 10px;
+
+    border-radius: 12px;
+
+    background: #faf8fc;
+
+    text-align: center;
+
+}
+
+
+.role-icon {
+
+    width: 32px;
+
+    height: 32px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin: 0 auto 6px;
+
+    border-radius: 9px;
+
+    background: #f0ddfa;
+
+    font-size: 15px;
+
+}
+
+
+.role-item strong {
+
+    display: block;
+
+    color: #493651;
+
+    font-size: 9px;
+
+}
+
+
+.role-item small {
+
+    display: block;
+
+    margin-top: 3px;
+
+    color: #9b919f;
+
+    font-size: 7px;
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.login-right footer {
+
+    margin-top: 22px;
+
+    color: #a198a5;
+
+    text-align: center;
+
+    font-size: 9px;
+
+    line-height: 1.7;
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 950px) {
+
+    .login-page {
+
+        width: 96%;
+
+    }
+
+
+    .login-left {
+
+        padding: 35px;
+
+    }
+
+
+    .welcome-text h1 {
+
+        font-size: 34px;
+
+    }
+
+
+    .attendance-preview {
+
+        width: 100%;
+
+        max-width: 330px;
+
+    }
+
+
+    .login-right {
+
+        padding: 30px;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    body {
+
+        background: #f5eef9;
+
+    }
+
+
+    .login-page {
+
+        width: 100%;
+
+        min-height: 100vh;
+
+        margin: 0;
+
+        display: block;
+
+        border-radius: 0;
+
+    }
+
+
+    .login-left {
+
+        width: 100%;
+
+        min-height: auto;
+
+        padding: 30px 25px 35px;
+
+    }
+
+
+    .system-logo {
+
+        margin-bottom: 35px;
+
+    }
+
+
+    .welcome-text h1 {
+
+        font-size: 30px;
+
+    }
+
+
+    .welcome-text p {
+
+        font-size: 12px;
+
+    }
+
+
+    .attendance-preview {
+
+        display: none;
+
+    }
+
+
+    .login-right {
+
+        width: 100%;
+
+        min-height: auto;
+
+        padding: 50px 20px 30px;
+
+    }
+
+
+    .back-home {
+
+        top: 20px;
+
+        left: 20px;
+
+    }
+
+
+    .login-card {
+
+        padding: 28px 22px;
+
+    }
+
+
+    .roles {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .role-item {
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 10px;
+
+        text-align: left;
+
+    }
+
+
+    .role-icon {
+
+        margin: 0;
+
+    }
+
+}
